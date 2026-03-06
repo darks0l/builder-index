@@ -1,0 +1,25 @@
+{
+  "name": "builder-index",
+  "version": "1.0.0",
+  "description": "ERC-8021 builder code indexer backend for Base",
+  "main": "src/scanner.js",
+  "scripts": {
+    "start": "node src/scanner.js",
+    "backfill": "node scripts/backfill.js",
+    "seed": "node scripts/seed-known.js",
+    "check": "node --check src/scanner.js && node --check src/db.js && node --check src/utils.js && node --check src/enrichment.js && node --check api/builders.js && node --check api/builder/[code].js && node --check api/leaderboard.js && node --check api/live.js && node --check api/stats.js && node --check api/health.js && node --check scripts/backfill.js && node --check scripts/seed-known.js"
+  },
+  "keywords": [
+    "base",
+    "erc-8021",
+    "indexer",
+    "vercel",
+    "sqlite"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "dotenv": "^16.4.7",
+    "ethers": "^6.13.5"
+  }
+}

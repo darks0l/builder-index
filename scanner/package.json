@@ -1,0 +1,16 @@
+{
+  "name": "builder-index-scanner",
+  "version": "1.0.0",
+  "description": "ERC-8021 builder code scanner for Base → Neon Postgres",
+  "main": "scan.js",
+  "scripts": {
+    "start": "node scan.js",
+    "seed": "node seed.js",
+    "init-db": "node init-db.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.0",
+    "ethers": "^6.13.5",
+    "dotenv": "^16.4.7"
+  }
+}
